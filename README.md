@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # AI-powered Industrial Knowledge Intelligence Platform (IKIP)
 
 IKIP is a full-stack, enterprise-ready web application designed for plant managers, operators, and safety officers to securely upload, search, and perform Retrieval-Augmented Generation (RAG) queries across complex industrial documentation.
@@ -107,3 +108,6 @@ Open [http://localhost:3000](http://localhost:3000) in your web browser.
 3. **Analytics Dashboard**: Visit the **Dashboard** page. The total document count, extracted equipment list (e.g. Pump, Boiler, Valve), maintenance activities, safety protocols, and recent activity will populate. Use the search bar to query equipment tags.
 4. **Interactive Chat**: Open the **AI Chatbot** page. Ask a specific question about your uploaded manual (e.g. *"What are the shutdown steps for Boiler B-201?"*). Review the markdown answer and click on the inline citation badges (e.g. `[Source #1]`) to review the original manual passage inside the inspection sidebar.
 5. **Knowledge Search**: Select **Knowledge Search** to execute semantic passage queries across the vector space.
+=======
+# Plantgpt
+>>>>>>> 7e568d17fcdd70def5e5aac1738a350b94d02a34
