@@ -1,0 +1,16 @@
+[
+  {
+    "_id": "6a3968bed004e55a0260f460",
+    "username": "gokul",
+    "email": "gokul5726@gmail.com",
+    "password": "$2a$10$YfycN4UrbagVwxJwhi496uF17cNcc0ja0DyS2MRq0cJ0t2b2YBC8K",
+    "createdAt": "2026-06-22T16:54:22.755Z"
+  },
+  {
+    "_id": "6a396cb2d004e55a0260f461",
+    "username": "gokul raj",
+    "email": "gokul579@gmail.com",
+    "password": "$2a$10$2MYia8YHl4P1YOJ3MqqLCOdqZF9wkUcLv6xB1f8cnxYUcK78qoVci",
+    "createdAt": "2026-06-22T17:11:14.487Z"
+  }
+]
